@@ -1,6 +1,12 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "aptoidetv",
+            "version": "1.0",
+            "packageName": "com.baostore.app",
+            "downloadUrl": "https://github.com/anhbaotv/BaoADBTool/releases/download/BaoADBTool/aptoidetv.apk"
+        },
+        {
             "title": "ATVTV",
             "version": "1.0.13",
             "packageName": "com.apptv.atvtv",
