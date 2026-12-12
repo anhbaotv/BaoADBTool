@@ -2,7 +2,7 @@
     "TRUYỀN HÌNH": [
         {
             "title": "Vietplaytv2.4",
-            "version": "1.0",
+            "version": "2.4",
             "packageName": "com.baostore.app",
             "downloadUrl": "https://github.com/anhbaotv/BaoADBTool/releases/download/BaoADBTool/Vietplaytv2.4.apk"
         },
