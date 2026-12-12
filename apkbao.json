@@ -11,12 +11,6 @@
             "version": "1.0.13",
             "packageName": "com.apptv.atvtv",
             "downloadUrl": "https://github.com/anhbaotv/BaoADBTool/releases/download/BaoADBTool/ATVTV_1.0.13.apk"
-        },
-        {
-            "title": "Oktivi (Example)",
-            "version": "3.9",
-            "packageName": "com.example.oktivi",
-            "downloadUrl": "https://github.com/anhbaotv/BaoADBTool/releases/download/BaoADBTool/Oktivi.Example._v3.9.apk"
         }
     ]
 }
